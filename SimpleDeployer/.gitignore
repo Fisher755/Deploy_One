@@ -1,0 +1,32 @@
+## .NET ##
+bin/
+obj/
+*.csproj.user
+*.userprefs
+
+## Build outputs ##
+publish/
+deploy-package/
+*.zip
+*.tar.gz
+*.7z
+
+## VS Code ##
+.vscode/
+.launchSettings.json
+
+## IDE ##
+.idea/
+*.swp
+*.swo
+
+## Logs ##
+*.log
+logs/
+
+## Runtime ##
+appsettings.Development.json
+appsettings.Local.json
+
+## Packages ##
+packages/
